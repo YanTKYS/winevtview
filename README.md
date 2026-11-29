@@ -57,6 +57,10 @@ powershell.exe -ExecutionPolicy Bypass -File .\winevtview.ps1
 - 本ツールはイベントログの**閲覧のみ**を行います。イベントログの変更・削除・クリアは行いません。
 - 対象は System / Application ログです。Security ログ、リモート PC のログ取得、常駐監視には対応していません。
 
+## 変更履歴
+
+主な変更は [CHANGELOG.md](CHANGELOG.md) に記載しています。
+
 ## ライセンス
 
 本リポジトリの自作部分（`winevtview.ps1` および `README.md`）は [MIT License](LICENSE) で提供します。
